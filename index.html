@@ -3,270 +3,267 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Effiq — Auditable inference optimization</title>
-<meta name="description" content="Effiq publishes inference-optimization verdicts with frozen protocols and recomputable evidence — including the FAILs.">
+<title>Effiq — Intelligent Infrastructure. Engineered with Evidence.</title>
+<meta name="description" content="Effiq Technologies, Inc. is an AI-native engineering and technology company bringing frontier AI into real-world systems — engineered with evidence.">
+<link rel="canonical" href="https://effiq.tech/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Effiq Technologies, Inc.">
+<meta property="og:title" content="Effiq — Intelligent Infrastructure. Engineered with Evidence.">
+<meta property="og:description" content="An AI-native engineering and technology company bringing frontier AI into real-world systems.">
+<meta property="og:url" content="https://effiq.tech/">
+<meta property="og:image" content="https://effiq.tech/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/01_hero_notext_desktop_2048x1152.webp" media="(min-width: 701px)" fetchpriority="high">
+<link rel="preload" as="image" href="assets/01_hero_notext_mobile_1080x1350.webp" media="(max-width: 700px)" fetchpriority="high">
+<link rel="stylesheet" href="rev02.css">
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
+
 <header class="site-head">
-<div class="wrap">
-<a class="brand" href="index.html"><svg class="seal" width="34" height="34" viewBox="0 0 100 100" role="img" aria-label="Effiq seal" xmlns="http://www.w3.org/2000/svg">
-<defs><path id="hring" d="M 50,50 m -37,0 a 37,37 0 1,1 74,0 a 37,37 0 1,1 -74,0"/></defs>
-<g fill="none" stroke="#3C403C">
-<circle cx="50" cy="50" r="48" stroke-width="1.5"/>
-<line x1="50.00" y1="10.00" x2="50.00" y2="4.00" stroke-width="1.4"/>
-<line x1="55.55" y1="7.86" x2="56.00" y2="4.39" stroke-width="0.7"/>
-<line x1="61.00" y1="8.95" x2="61.91" y2="5.57" stroke-width="0.7"/>
-<line x1="66.26" y1="10.74" x2="67.60" y2="7.50" stroke-width="0.7"/>
-<line x1="71.25" y1="13.19" x2="73.00" y2="10.16" stroke-width="0.7"/>
-<line x1="75.87" y1="16.28" x2="78.00" y2="13.51" stroke-width="0.7"/>
-<line x1="80.05" y1="19.95" x2="82.53" y2="17.47" stroke-width="0.7"/>
-<line x1="83.72" y1="24.13" x2="86.49" y2="22.00" stroke-width="0.7"/>
-<line x1="86.81" y1="28.75" x2="89.84" y2="27.00" stroke-width="0.7"/>
-<line x1="89.26" y1="33.74" x2="92.50" y2="32.40" stroke-width="0.7"/>
-<line x1="91.05" y1="39.00" x2="94.43" y2="38.09" stroke-width="0.7"/>
-<line x1="92.14" y1="44.45" x2="95.61" y2="44.00" stroke-width="0.7"/>
-<line x1="90.00" y1="50.00" x2="96.00" y2="50.00" stroke-width="1.4"/>
-<line x1="92.14" y1="55.55" x2="95.61" y2="56.00" stroke-width="0.7"/>
-<line x1="91.05" y1="61.00" x2="94.43" y2="61.91" stroke-width="0.7"/>
-<line x1="89.26" y1="66.26" x2="92.50" y2="67.60" stroke-width="0.7"/>
-<line x1="86.81" y1="71.25" x2="89.84" y2="73.00" stroke-width="0.7"/>
-<line x1="83.72" y1="75.87" x2="86.49" y2="78.00" stroke-width="0.7"/>
-<line x1="80.05" y1="80.05" x2="82.53" y2="82.53" stroke-width="0.7"/>
-<line x1="75.87" y1="83.72" x2="78.00" y2="86.49" stroke-width="0.7"/>
-<line x1="71.25" y1="86.81" x2="73.00" y2="89.84" stroke-width="0.7"/>
-<line x1="66.26" y1="89.26" x2="67.60" y2="92.50" stroke-width="0.7"/>
-<line x1="61.00" y1="91.05" x2="61.91" y2="94.43" stroke-width="0.7"/>
-<line x1="55.55" y1="92.14" x2="56.00" y2="95.61" stroke-width="0.7"/>
-<line x1="50.00" y1="90.00" x2="50.00" y2="96.00" stroke-width="1.4"/>
-<line x1="44.45" y1="92.14" x2="44.00" y2="95.61" stroke-width="0.7"/>
-<line x1="39.00" y1="91.05" x2="38.09" y2="94.43" stroke-width="0.7"/>
-<line x1="33.74" y1="89.26" x2="32.40" y2="92.50" stroke-width="0.7"/>
-<line x1="28.75" y1="86.81" x2="27.00" y2="89.84" stroke-width="0.7"/>
-<line x1="24.13" y1="83.72" x2="22.00" y2="86.49" stroke-width="0.7"/>
-<line x1="19.95" y1="80.05" x2="17.47" y2="82.53" stroke-width="0.7"/>
-<line x1="16.28" y1="75.87" x2="13.51" y2="78.00" stroke-width="0.7"/>
-<line x1="13.19" y1="71.25" x2="10.16" y2="73.00" stroke-width="0.7"/>
-<line x1="10.74" y1="66.26" x2="7.50" y2="67.60" stroke-width="0.7"/>
-<line x1="8.95" y1="61.00" x2="5.57" y2="61.91" stroke-width="0.7"/>
-<line x1="7.86" y1="55.55" x2="4.39" y2="56.00" stroke-width="0.7"/>
-<line x1="10.00" y1="50.00" x2="4.00" y2="50.00" stroke-width="1.4"/>
-<line x1="7.86" y1="44.45" x2="4.39" y2="44.00" stroke-width="0.7"/>
-<line x1="8.95" y1="39.00" x2="5.57" y2="38.09" stroke-width="0.7"/>
-<line x1="10.74" y1="33.74" x2="7.50" y2="32.40" stroke-width="0.7"/>
-<line x1="13.19" y1="28.75" x2="10.16" y2="27.00" stroke-width="0.7"/>
-<line x1="16.28" y1="24.13" x2="13.51" y2="22.00" stroke-width="0.7"/>
-<line x1="19.95" y1="19.95" x2="17.47" y2="17.47" stroke-width="0.7"/>
-<line x1="24.13" y1="16.28" x2="22.00" y2="13.51" stroke-width="0.7"/>
-<line x1="28.75" y1="13.19" x2="27.00" y2="10.16" stroke-width="0.7"/>
-<line x1="33.74" y1="10.74" x2="32.40" y2="7.50" stroke-width="0.7"/>
-<line x1="39.00" y1="8.95" x2="38.09" y2="5.57" stroke-width="0.7"/>
-<line x1="44.45" y1="7.86" x2="44.00" y2="4.39" stroke-width="0.7"/>
-<circle cx="50" cy="50" r="33" stroke-width="1"/>
-<circle cx="50" cy="50" r="31" stroke-width="0.6"/>
-</g>
-<text font-family="'IBM Plex Mono',monospace" font-size="5.4" letter-spacing="1.55" fill="#3C403C">
-<textPath href="#hring" startOffset="1.5%">FROZEN BEFORE EXECUTION · RECOMPUTABLE VERDICTS · EFFIQ ·</textPath>
-</text>
-<text x="50" y="53.5" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-weight="600" font-size="14.5" letter-spacing="1.5" fill="#3C403C">EFFIQ</text>
-<text x="50" y="62" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="4.6" letter-spacing="2.2" fill="#3C403C">EST. 2026</text>
-</svg><span><span class="brand-name">EFFIQ</span><span class="brand-sub">AUDITABLE INFERENCE OPTIMIZATION</span></span></a>
-<nav class="site-nav">
-<a href="index.html">Ledger</a>
-<a href="https://github.com/effiq">GitHub</a>
-<a href="https://effiq.substack.com">Newsletter</a>
-</nav>
-</div>
+  <div class="wrap bar">
+    <a class="brand" href="index.html" aria-label="Effiq home">
+      <svg width="34" height="34" viewBox="0 0 100 100" role="img" aria-label="Effiq seal" xmlns="http://www.w3.org/2000/svg">
+        <g fill="none" stroke="#F2EEE6">
+          <circle cx="50" cy="50" r="48" stroke-width="2.4"/>
+          <circle cx="50" cy="50" r="33" stroke-width="1.6"/>
+          <circle cx="50" cy="50" r="31" stroke-width="0.9"/>
+        </g>
+        <text x="50" y="57" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-weight="600" font-size="24" letter-spacing="2" fill="#F2EEE6">E</text>
+      </svg>
+      <span><span class="brand-name">EFFIQ</span><span class="brand-sub">ENGINEERED WITH EVIDENCE</span></span>
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu<span class="bars" aria-hidden="true"></span></button>
+    <nav class="site-nav" id="site-nav" aria-label="Primary">
+      <a href="index.html" aria-current="page"><span class="n">01</span>Home</a>
+      <a href="technology.html"><span class="n">02</span>Technology</a>
+      <a href="products.html"><span class="n">03</span>Products</a>
+      <a href="company.html"><span class="n">04</span>Company</a>
+      <a class="cta" href="company.html#contact">Contact</a>
+    </nav>
+  </div>
 </header>
-<section class="hero">
-<div class="wrap">
-<svg class="seal" width="128" height="128" viewBox="0 0 100 100" role="img" aria-label="Effiq seal" xmlns="http://www.w3.org/2000/svg">
-<defs><path id="heroring" d="M 50,50 m -37,0 a 37,37 0 1,1 74,0 a 37,37 0 1,1 -74,0"/></defs>
-<g fill="none" stroke="#3C403C">
-<circle cx="50" cy="50" r="48" stroke-width="1.5"/>
-<line x1="50.00" y1="10.00" x2="50.00" y2="4.00" stroke-width="1.4"/>
-<line x1="55.55" y1="7.86" x2="56.00" y2="4.39" stroke-width="0.7"/>
-<line x1="61.00" y1="8.95" x2="61.91" y2="5.57" stroke-width="0.7"/>
-<line x1="66.26" y1="10.74" x2="67.60" y2="7.50" stroke-width="0.7"/>
-<line x1="71.25" y1="13.19" x2="73.00" y2="10.16" stroke-width="0.7"/>
-<line x1="75.87" y1="16.28" x2="78.00" y2="13.51" stroke-width="0.7"/>
-<line x1="80.05" y1="19.95" x2="82.53" y2="17.47" stroke-width="0.7"/>
-<line x1="83.72" y1="24.13" x2="86.49" y2="22.00" stroke-width="0.7"/>
-<line x1="86.81" y1="28.75" x2="89.84" y2="27.00" stroke-width="0.7"/>
-<line x1="89.26" y1="33.74" x2="92.50" y2="32.40" stroke-width="0.7"/>
-<line x1="91.05" y1="39.00" x2="94.43" y2="38.09" stroke-width="0.7"/>
-<line x1="92.14" y1="44.45" x2="95.61" y2="44.00" stroke-width="0.7"/>
-<line x1="90.00" y1="50.00" x2="96.00" y2="50.00" stroke-width="1.4"/>
-<line x1="92.14" y1="55.55" x2="95.61" y2="56.00" stroke-width="0.7"/>
-<line x1="91.05" y1="61.00" x2="94.43" y2="61.91" stroke-width="0.7"/>
-<line x1="89.26" y1="66.26" x2="92.50" y2="67.60" stroke-width="0.7"/>
-<line x1="86.81" y1="71.25" x2="89.84" y2="73.00" stroke-width="0.7"/>
-<line x1="83.72" y1="75.87" x2="86.49" y2="78.00" stroke-width="0.7"/>
-<line x1="80.05" y1="80.05" x2="82.53" y2="82.53" stroke-width="0.7"/>
-<line x1="75.87" y1="83.72" x2="78.00" y2="86.49" stroke-width="0.7"/>
-<line x1="71.25" y1="86.81" x2="73.00" y2="89.84" stroke-width="0.7"/>
-<line x1="66.26" y1="89.26" x2="67.60" y2="92.50" stroke-width="0.7"/>
-<line x1="61.00" y1="91.05" x2="61.91" y2="94.43" stroke-width="0.7"/>
-<line x1="55.55" y1="92.14" x2="56.00" y2="95.61" stroke-width="0.7"/>
-<line x1="50.00" y1="90.00" x2="50.00" y2="96.00" stroke-width="1.4"/>
-<line x1="44.45" y1="92.14" x2="44.00" y2="95.61" stroke-width="0.7"/>
-<line x1="39.00" y1="91.05" x2="38.09" y2="94.43" stroke-width="0.7"/>
-<line x1="33.74" y1="89.26" x2="32.40" y2="92.50" stroke-width="0.7"/>
-<line x1="28.75" y1="86.81" x2="27.00" y2="89.84" stroke-width="0.7"/>
-<line x1="24.13" y1="83.72" x2="22.00" y2="86.49" stroke-width="0.7"/>
-<line x1="19.95" y1="80.05" x2="17.47" y2="82.53" stroke-width="0.7"/>
-<line x1="16.28" y1="75.87" x2="13.51" y2="78.00" stroke-width="0.7"/>
-<line x1="13.19" y1="71.25" x2="10.16" y2="73.00" stroke-width="0.7"/>
-<line x1="10.74" y1="66.26" x2="7.50" y2="67.60" stroke-width="0.7"/>
-<line x1="8.95" y1="61.00" x2="5.57" y2="61.91" stroke-width="0.7"/>
-<line x1="7.86" y1="55.55" x2="4.39" y2="56.00" stroke-width="0.7"/>
-<line x1="10.00" y1="50.00" x2="4.00" y2="50.00" stroke-width="1.4"/>
-<line x1="7.86" y1="44.45" x2="4.39" y2="44.00" stroke-width="0.7"/>
-<line x1="8.95" y1="39.00" x2="5.57" y2="38.09" stroke-width="0.7"/>
-<line x1="10.74" y1="33.74" x2="7.50" y2="32.40" stroke-width="0.7"/>
-<line x1="13.19" y1="28.75" x2="10.16" y2="27.00" stroke-width="0.7"/>
-<line x1="16.28" y1="24.13" x2="13.51" y2="22.00" stroke-width="0.7"/>
-<line x1="19.95" y1="19.95" x2="17.47" y2="17.47" stroke-width="0.7"/>
-<line x1="24.13" y1="16.28" x2="22.00" y2="13.51" stroke-width="0.7"/>
-<line x1="28.75" y1="13.19" x2="27.00" y2="10.16" stroke-width="0.7"/>
-<line x1="33.74" y1="10.74" x2="32.40" y2="7.50" stroke-width="0.7"/>
-<line x1="39.00" y1="8.95" x2="38.09" y2="5.57" stroke-width="0.7"/>
-<line x1="44.45" y1="7.86" x2="44.00" y2="4.39" stroke-width="0.7"/>
-<circle cx="50" cy="50" r="33" stroke-width="1"/>
-<circle cx="50" cy="50" r="31" stroke-width="0.6"/>
-</g>
-<text font-family="'IBM Plex Mono',monospace" font-size="5.4" letter-spacing="1.55" fill="#3C403C">
-<textPath href="#heroring" startOffset="1.5%">FROZEN BEFORE EXECUTION · RECOMPUTABLE VERDICTS · EFFIQ ·</textPath>
-</text>
-<text x="50" y="53.5" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-weight="600" font-size="14.5" letter-spacing="1.5" fill="#3C403C">EFFIQ</text>
-<text x="50" y="62" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="4.6" letter-spacing="2.2" fill="#3C403C">EST. 2026</text>
-</svg>
-<div>
-<div class="hero-kicker">EFFIQ · VERDICT LEDGER · EST. 2026</div>
-<h1>We sell inference optimization. Our evidence is public — including the FAILs.</h1>
-<p class="lede">Every protocol is frozen before execution. Every number on this site can be recomputed from public logs. When a run fails its own decision rule, the failure goes in the ledger next to the passes.</p>
-<div class="cta-row">
-<a class="btn btn-inv" href="https://effiq.substack.com">SUBSCRIBE — SUBSTACK</a>
-<a class="btn btn-plain" href="https://github.com/effiq">EVIDENCE — GITHUB</a>
-</div>
-</div>
-</div>
+
+<main id="main">
+
+<section class="hero" aria-label="Brand opening">
+  <div class="hero-media" aria-hidden="true">
+    <picture>
+      <source media="(max-width: 700px)" srcset="assets/01_hero_notext_mobile_1080x1350.webp" type="image/webp">
+      <source media="(max-width: 700px)" srcset="assets/01_hero_notext_mobile_1080x1350.jpg" type="image/jpeg">
+      <source srcset="assets/01_hero_notext_desktop_2048x1152.webp" type="image/webp">
+      <img src="assets/01_hero_notext_desktop_2048x1152.jpg" alt="" width="2048" height="1152" fetchpriority="high" decoding="async">
+    </picture>
+  </div>
+  <div class="hero-scrim" aria-hidden="true"></div>
+  <div class="wrap hero-grid">
+    <div class="copy">
+      <p class="hero-kicker mono ld ld-1"><span>Effiq Technologies, Inc.</span></p>
+      <h1 class="ld ld-2">Intelligent Infrastructure.<span class="thin">Engineered with Evidence.</span></h1>
+      <p class="hero-lede ld ld-3">We engineer the convergence of frontier AI and the real world — turning emerging capabilities into systems built for practical impact.</p>
+      <div class="hero-cta ld ld-4">
+        <a class="btn" href="technology.html">Explore Our Technology</a>
+        <a class="btn ghost" href="products.html">Discover Our Products</a>
+      </div>
+    </div>
+  </div>
+  <nav class="hero-index ld ld-5" aria-label="On this page">
+    <a href="#opening"><span class="n">01</span>The Company</a>
+    <a href="#vision"><span class="n">02</span>Our Vision</a>
+    <a href="#horizons"><span class="n">03</span>Technology Horizons</a>
+    <a href="#products"><span class="n">04</span>Current Products</a>
+    <a href="#outcomes"><span class="n">05</span>Selected Outcomes</a>
+    <a href="#philosophy"><span class="n">06</span>Philosophy</a>
+  </nav>
 </section>
-<main class="wrap">
-<div class="ledger-head"><span>THE LEDGER</span><span>SEVEN ENTRIES · OCTOBER 2026</span></div>
-<ul class="ledger">
-<li><a href="essays/essay-001-quantization-speedup.html">
-<span class="no">01</span>
-<span><span class="title">Your quantization speedup doesn’t transfer to your workload</span><span class="dek">FP8, speculative decoding, polished charts — and why none of those numbers were ever true for your workload.</span></span>
-<span class="meta"><span class="kind">ESSAY 001</span>OCTOBER 2, 2026</span>
-</a></li><li><a href="essays/essay-002-replaying-production-traffic.html">
-<span class="no">02</span>
-<span><span class="title">We replayed real production traffic at FP8: the 2.33× held — “no measurable quality loss” didn’t</span><span class="dek">We replayed real production traffic against FP8 and published the run — method, logs, and all.</span></span>
-<span class="meta"><span class="kind">ESSAY 002</span>OCTOBER 6, 2026</span>
-</a></li><li><a href="essays/essay-003-we-published-our-fail.html">
-<span class="no">03</span>
-<span><span class="title">After the 2.33×, we published our own FAIL</span><span class="dek">Our first public run failed its own decision rule. The failure is in the repository, next to everything else.</span></span>
-<span class="meta"><span class="verdict-fail">VERDICT FAIL</span><span class="kind">ESSAY 003</span>OCTOBER 8, 2026</span>
-</a></li><li><a href="essays/guide-001-three-questions.html">
-<span class="no">04</span>
-<span><span class="title">Three Questions to Ask Before Buying Inference Optimization</span><span class="dek">Three questions that separate an optimization vendor from a benchmarking rumor — ask them before you sign.</span></span>
-<span class="meta"><span class="kind">BUYER’S GUIDE 001</span>OCTOBER 10, 2026</span>
-</a></li><li><a href="essays/nine-ways-inference-benchmarks-lie.html">
-<span class="no">05</span>
-<span><span class="title">Nine Ways Inference Benchmarks Lie</span><span class="dek">A field guide to unreliable numbers — nine failure modes, the tell for each, and the discipline that catches it.</span></span>
-<span class="meta"><span class="kind">FIELD GUIDE</span>OCTOBER 12, 2026</span>
-</a></li><li><a href="essays/essay-004-three-days-after-the-fail.html">
-<span class="no">06</span>
-<span><span class="title">Three days after the FAIL, we published a PASS</span><span class="dek">Same protocol, same decision rule, three days later. This time the lower bound cleared the gate.</span></span>
-<span class="meta"><span class="verdict-pass">VERDICT PASS</span><span class="kind">ESSAY 004</span>OCTOBER 13, 2026</span>
-</a></li><li><a href="essays/essay-005-the-machine-said-no.html">
-<span class="no">07</span>
-<span><span class="title">The machine said no — twice</span><span class="dek">Pilot 005 was the first pilot run entirely by the frozen pipeline. Its first batch: one baseline pass, two negatives — produced and published by the machine itself.</span></span>
-<span class="meta"><span class="verdict-fail">VERDICT 1 PASS · 2 FAIL</span><span class="kind">ESSAY 005</span>OCTOBER 24, 2026</span>
-</a></li>
-</ul>
+
+<section class="sec light" id="opening">
+  <div class="wrap">
+    <p class="sec-kicker mono rv">01 · The Company</p>
+    <p class="statement rv rv-d1">Effiq is an AI-native engineering and technology company. <em>We bring frontier artificial intelligence into the real world — and we hold every claim about our work to a standard you can verify.</em></p>
+    <div class="cols" style="margin-top:clamp(28px,4vh,48px)">
+      <p class="rv rv-d2">Our long-term focus is the space where emerging AI capability meets complex real-world systems: compute and infrastructure, industrial and operational environments, intelligent decision and physical systems. Wherever a new capability can be engineered into practical value, that is where we intend to work.</p>
+      <p class="rv rv-d3">We are AI-native by construction and evidence-bound by discipline. What we publish is what has been measured, with its boundaries stated next to the number — because a claim you cannot recompute is a rumor, and real-world systems cannot run on rumors.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="vision" aria-label="Our vision">
+  <div class="band-bg" aria-hidden="true">
+    <picture>
+      <source media="(max-width: 700px)" srcset="assets/02_vision_bg_mobile_1080x1350.webp" type="image/webp">
+      <source media="(max-width: 700px)" srcset="assets/02_vision_bg_mobile_1080x1350.jpg" type="image/jpeg">
+      <source srcset="assets/02_vision_bg_desktop_1920x820.webp" type="image/webp">
+      <img src="assets/02_vision_bg_desktop_1920x820.jpg" alt="" width="1920" height="820" loading="lazy" decoding="async">
+    </picture>
+  </div>
+  <div class="band-scrim" aria-hidden="true"></div>
+  <div class="wrap">
+    <p class="sec-kicker mono rv">02 · Our Vision</p>
+    <h2 class="rv rv-d1">Engineering <span class="thin">what comes next.</span></h2>
+    <p class="rv rv-d2">Our mission is continuous: explore frontier artificial intelligence, and turn it into engineered systems, infrastructure and products that solve complex problems in the real world. Each wave of AI capability creates new ground for engineering — and engineering, done with discipline, is what turns capability into something the world can rely on.</p>
+    <p class="rv rv-d3">Effiq is built for that long game: rigorous in the process, clear in the outcome.</p>
+  </div>
+</section>
+
+<section class="sec light on-light" id="horizons">
+  <div class="wrap">
+    <div class="sec-head rv"><span class="sec-no">03</span><h2>Technology horizons <span class="thin">— where we engineer.</span></h2></div>
+    <div class="principles rv rv-d1">
+      <div class="principle">
+        <span class="pr-no">A</span>
+        <div><h3>AI Systems &amp; Engineering</h3><p>AI-native engineering, model and inference engineering, intelligent software and automation, and the evaluation and optimization of AI systems.</p></div>
+      </div>
+      <div class="principle">
+        <span class="pr-no">B</span>
+        <div><h3>AI Infrastructure &amp; Compute</h3><p>Compute systems, inference infrastructure and serving stacks — and the efficiency, performance and cost engineering that determines what AI actually costs to run.</p></div>
+      </div>
+      <div class="principle">
+        <span class="pr-no">C</span>
+        <div><h3>Applied &amp; Industrial AI</h3><p>AI applied to complex operational systems: industrial intelligence, energy and infrastructure applications, decision intelligence and operational optimization.</p></div>
+      </div>
+      <div class="principle">
+        <span class="pr-no">D</span>
+        <div><h3>Intelligent &amp; Physical Systems</h3><p>Digital-twin systems, intelligent physical infrastructure, and AI-enabled control and decision systems for the physical world.</p></div>
+      </div>
+    </div>
+    <p class="rv rv-d2" style="margin-top:clamp(28px,4vh,44px); color:var(--ink-soft); font-size:14px; max-width:72ch">These are long-term areas of engineering interest — not a catalog of shipping products. What is product today is stated as product; what is exploration is stated as exploration.</p>
+    <div style="margin-top:28px" class="rv rv-d3">
+      <a class="btn ghost" href="technology.html">Explore Our Technology</a>
+    </div>
+  </div>
+</section>
+
+<section class="sec dark" id="products">
+  <div class="wrap">
+    <div class="sec-head rv"><span class="sec-no">04</span><h2>Current products. <span class="thin">Not the limits of our ambition.</span></h2></div>
+    <div class="joule rv rv-d1">
+      <div>
+        <span class="p-tag mono">Joule — an Effiq Technologies, Inc. product</span>
+        <h3>Power, negotiated.</h3>
+        <p class="p-sub">AI Factory Energy Flexibility</p>
+        <p>For each 10 MW of AI data-center load, our model estimates a potential annual flexibility value of €0.9–1.3 million across the European markets assessed to date — a modeled estimate, not realized revenue. Joule is designed to turn that load into a flexibility asset: vendor- and hardware-neutral, SLA-safe by design, every action evidenced at 15-second granularity.</p>
+        <div class="p-foot">
+          <a class="btn ghost" href="https://www.joule-os.com" rel="noopener">joule-os.com&nbsp;↗</a>
+          <a class="btn ghost" href="products.html">Products page</a>
+        </div>
+      </div>
+      <div class="j-mark" aria-hidden="true">JOULE</div>
+    </div>
+    <div class="cols rv rv-d2" style="margin-top:clamp(40px,6vh,64px)">
+      <p class="lead">Inference Economics <span class="thin">— performance you can meter.</span></p>
+      <div>
+        <p>Our second current product applies the same discipline to the AI serving layer: measured engineering engagements that recover the throughput default inference configurations leave behind — validated on real GPUs, against production-shaped workloads, under decision rules fixed before measurement begins.</p>
+        <div style="margin-top:26px; display:flex; gap:14px; flex-wrap:wrap">
+          <a class="btn ghost" href="products.html">How an engagement works</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec light on-light" id="outcomes">
+  <div class="wrap">
+    <div class="sec-head rv"><span class="sec-no">05</span><h2>Selected outcomes <span class="thin">— measured, scoped, verifiable.</span></h2></div>
+  </div>
+  <div class="wrap">
+    <div class="numbers rv rv-d1">
+      <div class="num">
+        <div class="num-big">1.92<span class="u">×</span></div>
+        <div class="num-cap"><span class="mono">Inference throughput — controlled validation</span>95% CI [1.63, 2.32] against a pre-registered bar of 1.50×, with no measurable quality loss under blind multi-judge scoring. Single NVIDIA H100 SXM · Qwen2.5-14B-Instruct · vLLM · workload anchored to a public Azure production trace.</div>
+      </div>
+      <div class="num">
+        <div class="num-big">1.42<span class="u">×</span></div>
+        <div class="num-cap"><span class="mono">Inference throughput — controlled validation</span>95% CI [1.39, 1.44] against a pre-registered bar of 1.20×, with no measurable quality loss under blind external judging. Single NVIDIA L40S · Qwen2.5-14B-Instruct · vLLM · long-context workload.</div>
+      </div>
+      <div class="num">
+        <div class="num-big">€0.9–1.3<span class="u">M</span></div>
+        <div class="num-cap"><span class="mono">Flexibility value — modeled estimate</span>Estimated annual flexibility value per 10 MW of AI data-center load, modeled on official market data across the European markets assessed to date. A modeled estimate, not realized revenue.</div>
+      </div>
+    </div>
+    <p class="rv rv-d2" style="margin-top:28px; color:var(--ink-soft); font-size:14px; max-width:72ch">Performance figures are controlled engineering validation on real GPUs under frozen, pre-registered protocols — not customer production deployments. Results hold inside the stated measurement cell; outside it, they are not claimed. Complete measurement records are maintained and available in technical due diligence.</p>
+  </div>
+</section>
+
+<section class="band" id="philosophy" aria-label="Engineering philosophy">
+  <div class="band-bg" aria-hidden="true">
+    <picture>
+      <source media="(max-width: 700px)" srcset="assets/05_evidence_band_clean_736x338.webp" type="image/webp">
+      <source media="(max-width: 700px)" srcset="assets/05_evidence_band_clean_736x338.jpg" type="image/jpeg">
+      <source srcset="assets/05_evidence_band_clean_1920x882.webp" type="image/webp">
+      <img src="assets/05_evidence_band_clean_1920x882.jpg" alt="" width="1920" height="882" loading="lazy" decoding="async">
+    </picture>
+  </div>
+  <div class="band-scrim" aria-hidden="true"></div>
+  <div class="wrap">
+    <p class="sec-kicker mono rv">06 · Engineering Philosophy</p>
+    <h2 class="rv rv-d1">Rigor in the process. <span class="thin">Clarity in the outcome.</span></h2>
+    <p class="rv rv-d2">Internally, we keep a complete engineering record: frozen protocols, raw measurements, verdicts, corrections. Externally, we publish what matters to a decision-maker — results that are material, defensible and precisely scoped. If a published claim is later shown to be wrong, it is corrected on the record.</p>
+    <p class="rv rv-d3">That is the whole philosophy: the discipline stays in the process, so the outcome can be simple.</p>
+  </div>
+</section>
+
+<section class="band" id="company" aria-label="About Effiq">
+  <div class="band-bg" aria-hidden="true">
+    <picture>
+      <source media="(max-width: 700px)" srcset="assets/06_company_mobile_1080x1350.webp" type="image/webp">
+      <source media="(max-width: 700px)" srcset="assets/06_company_mobile_1080x1350.jpg" type="image/jpeg">
+      <source srcset="assets/06_company_bg_desktop_1920x820.webp" type="image/webp">
+      <img src="assets/06_company_bg_desktop_1920x820.jpg" alt="" width="1920" height="820" loading="lazy" decoding="async">
+    </picture>
+  </div>
+  <div class="band-scrim" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="sec-head rv"><span class="sec-no">07</span><h2>Here for <span class="thin">the long term.</span></h2></div>
+    <p class="rv rv-d1">Effiq Technologies, Inc. — a US-registered AI-native engineering and technology company. Built to keep exploring where new AI capability meets the real world — and built to be audited.</p>
+    <div class="rv rv-d2" style="margin-top:26px; display:flex; gap:14px; flex-wrap:wrap">
+      <a class="btn ghost" href="company.html">About the company</a>
+      <a class="btn ghost" href="company.html#contact">Contact us</a>
+    </div>
+  </div>
+</section>
+
 </main>
-<section class="strip">
-<div class="wrap">
-<div class="cell"><h2>METHOD</h2><p>Hypotheses, workloads, and decision rules are written down and frozen before any measurement runs. <a href="https://github.com/effiq/protocol">Read the protocol →</a></p></div>
-<div class="cell"><h2>EVIDENCE</h2><p>Raw logs, seeds, and scripts ship with every verdict — a complete run, including a published failure. <a href="https://github.com/effiq/practice">Inspect a run →</a></p></div>
-<div class="cell"><h2>CONTACT</h2><p>Buying inference optimization? Ask us the three questions in entry 04 — we built the ledger to answer them. <a href="https://effiq.substack.com">effiq.substack.com →</a></p></div>
-</div>
-</section>
-<footer class="colophon">
-<div class="wrap">
-<svg class="seal" width="40" height="40" viewBox="0 0 100 100" role="img" aria-label="Effiq seal" xmlns="http://www.w3.org/2000/svg">
-<defs><path id="fring" d="M 50,50 m -37,0 a 37,37 0 1,1 74,0 a 37,37 0 1,1 -74,0"/></defs>
-<g fill="none" stroke="#3C403C">
-<circle cx="50" cy="50" r="48" stroke-width="1.5"/>
-<line x1="50.00" y1="10.00" x2="50.00" y2="4.00" stroke-width="1.4"/>
-<line x1="55.55" y1="7.86" x2="56.00" y2="4.39" stroke-width="0.7"/>
-<line x1="61.00" y1="8.95" x2="61.91" y2="5.57" stroke-width="0.7"/>
-<line x1="66.26" y1="10.74" x2="67.60" y2="7.50" stroke-width="0.7"/>
-<line x1="71.25" y1="13.19" x2="73.00" y2="10.16" stroke-width="0.7"/>
-<line x1="75.87" y1="16.28" x2="78.00" y2="13.51" stroke-width="0.7"/>
-<line x1="80.05" y1="19.95" x2="82.53" y2="17.47" stroke-width="0.7"/>
-<line x1="83.72" y1="24.13" x2="86.49" y2="22.00" stroke-width="0.7"/>
-<line x1="86.81" y1="28.75" x2="89.84" y2="27.00" stroke-width="0.7"/>
-<line x1="89.26" y1="33.74" x2="92.50" y2="32.40" stroke-width="0.7"/>
-<line x1="91.05" y1="39.00" x2="94.43" y2="38.09" stroke-width="0.7"/>
-<line x1="92.14" y1="44.45" x2="95.61" y2="44.00" stroke-width="0.7"/>
-<line x1="90.00" y1="50.00" x2="96.00" y2="50.00" stroke-width="1.4"/>
-<line x1="92.14" y1="55.55" x2="95.61" y2="56.00" stroke-width="0.7"/>
-<line x1="91.05" y1="61.00" x2="94.43" y2="61.91" stroke-width="0.7"/>
-<line x1="89.26" y1="66.26" x2="92.50" y2="67.60" stroke-width="0.7"/>
-<line x1="86.81" y1="71.25" x2="89.84" y2="73.00" stroke-width="0.7"/>
-<line x1="83.72" y1="75.87" x2="86.49" y2="78.00" stroke-width="0.7"/>
-<line x1="80.05" y1="80.05" x2="82.53" y2="82.53" stroke-width="0.7"/>
-<line x1="75.87" y1="83.72" x2="78.00" y2="86.49" stroke-width="0.7"/>
-<line x1="71.25" y1="86.81" x2="73.00" y2="89.84" stroke-width="0.7"/>
-<line x1="66.26" y1="89.26" x2="67.60" y2="92.50" stroke-width="0.7"/>
-<line x1="61.00" y1="91.05" x2="61.91" y2="94.43" stroke-width="0.7"/>
-<line x1="55.55" y1="92.14" x2="56.00" y2="95.61" stroke-width="0.7"/>
-<line x1="50.00" y1="90.00" x2="50.00" y2="96.00" stroke-width="1.4"/>
-<line x1="44.45" y1="92.14" x2="44.00" y2="95.61" stroke-width="0.7"/>
-<line x1="39.00" y1="91.05" x2="38.09" y2="94.43" stroke-width="0.7"/>
-<line x1="33.74" y1="89.26" x2="32.40" y2="92.50" stroke-width="0.7"/>
-<line x1="28.75" y1="86.81" x2="27.00" y2="89.84" stroke-width="0.7"/>
-<line x1="24.13" y1="83.72" x2="22.00" y2="86.49" stroke-width="0.7"/>
-<line x1="19.95" y1="80.05" x2="17.47" y2="82.53" stroke-width="0.7"/>
-<line x1="16.28" y1="75.87" x2="13.51" y2="78.00" stroke-width="0.7"/>
-<line x1="13.19" y1="71.25" x2="10.16" y2="73.00" stroke-width="0.7"/>
-<line x1="10.74" y1="66.26" x2="7.50" y2="67.60" stroke-width="0.7"/>
-<line x1="8.95" y1="61.00" x2="5.57" y2="61.91" stroke-width="0.7"/>
-<line x1="7.86" y1="55.55" x2="4.39" y2="56.00" stroke-width="0.7"/>
-<line x1="10.00" y1="50.00" x2="4.00" y2="50.00" stroke-width="1.4"/>
-<line x1="7.86" y1="44.45" x2="4.39" y2="44.00" stroke-width="0.7"/>
-<line x1="8.95" y1="39.00" x2="5.57" y2="38.09" stroke-width="0.7"/>
-<line x1="10.74" y1="33.74" x2="7.50" y2="32.40" stroke-width="0.7"/>
-<line x1="13.19" y1="28.75" x2="10.16" y2="27.00" stroke-width="0.7"/>
-<line x1="16.28" y1="24.13" x2="13.51" y2="22.00" stroke-width="0.7"/>
-<line x1="19.95" y1="19.95" x2="17.47" y2="17.47" stroke-width="0.7"/>
-<line x1="24.13" y1="16.28" x2="22.00" y2="13.51" stroke-width="0.7"/>
-<line x1="28.75" y1="13.19" x2="27.00" y2="10.16" stroke-width="0.7"/>
-<line x1="33.74" y1="10.74" x2="32.40" y2="7.50" stroke-width="0.7"/>
-<line x1="39.00" y1="8.95" x2="38.09" y2="5.57" stroke-width="0.7"/>
-<line x1="44.45" y1="7.86" x2="44.00" y2="4.39" stroke-width="0.7"/>
-<circle cx="50" cy="50" r="33" stroke-width="1"/>
-<circle cx="50" cy="50" r="31" stroke-width="0.6"/>
-</g>
-<text font-family="'IBM Plex Mono',monospace" font-size="5.4" letter-spacing="1.55" fill="#3C403C">
-<textPath href="#fring" startOffset="1.5%">FROZEN BEFORE EXECUTION · RECOMPUTABLE VERDICTS · EFFIQ ·</textPath>
-</text>
-<text x="50" y="53.5" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-weight="600" font-size="14.5" letter-spacing="1.5" fill="#3C403C">EFFIQ</text>
-<text x="50" y="62" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="4.6" letter-spacing="2.2" fill="#3C403C">EST. 2026</text>
-</svg>
-<span>© 2026 EFFIQ TECHNOLOGIES, INC.</span>
-<span>FROZEN BEFORE EXECUTION</span>
-<span class="spacer"></span>
-<a href="https://github.com/effiq">GITHUB</a>
-<a href="https://effiq.substack.com">SUBSTACK</a>
-<a href="https://effiq.tech">EFFIQ.TECH</a>
-</div>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-word" aria-hidden="true">EFFIQ</div>
+    <nav class="foot-grid" aria-label="Footer">
+      <div>
+        <span class="mono">Navigate</span>
+        <a href="index.html">Home</a>
+        <a href="technology.html">Technology</a>
+        <a href="products.html">Products</a>
+        <a href="company.html">Company</a>
+      </div>
+      <div>
+        <span class="mono">Products</span>
+        <a href="https://www.joule-os.com" rel="noopener">Joule — joule-os.com</a>
+        <a href="products.html">Products overview</a>
+      </div>
+      <div>
+        <span class="mono">Company</span>
+        <a href="company.html">About Effiq</a>
+        <a href="company.html#contact">Contact</a>
+      </div>
+      <div>
+        <span class="mono">Contact</span>
+        <a href="mailto:hello@effiq.tech">hello@effiq.tech</a>
+        <a href="company.html#contact">Start a conversation</a>
+      </div>
+    </nav>
+    <div class="foot-base">
+      <span>© 2026 Effiq Technologies, Inc.</span>
+      <span>Intelligent infrastructure · Engineered with evidence</span>
+      <span>Est. 2026</span>
+    </div>
+  </div>
 </footer>
+
+<script src="main.js" defer></script>
 </body>
 </html>
